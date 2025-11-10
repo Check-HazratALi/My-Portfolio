@@ -1,11 +1,11 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/components/default_button.dart';
-import 'package:my_portfolio/components/my_outline_button.dart';
-import 'package:my_portfolio/constants.dart';
-import 'package:my_portfolio/sections/about/components/about_section_text.dart';
-import 'package:my_portfolio/sections/about/components/about_text_widgets.dart';
-import 'package:my_portfolio/sections/about/components/experience_card.dart';
+import 'package:check_hazratali/components/default_button.dart';
+import 'package:check_hazratali/components/my_outline_button.dart';
+import 'package:check_hazratali/constants.dart';
+import 'package:check_hazratali/sections/about/components/about_section_text.dart';
+import 'package:check_hazratali/sections/about/components/about_text_widgets.dart';
+import 'package:check_hazratali/sections/about/components/experience_card.dart';
 
 class AboutSection extends StatelessWidget {
   const AboutSection({super.key});

@@ -1,5 +1,5 @@
 import 'package:flutter/cupertino.dart';
-import 'package:my_portfolio/constants.dart';
+import 'package:check_hazratali/constants.dart';
 
 class AboutSectionText extends StatelessWidget {
   const AboutSectionText({super.key, required this.text});

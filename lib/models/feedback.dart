@@ -19,21 +19,21 @@ List<Feedback> feedbacks = [
     id: 1,
     name: "Ronald Thompson",
     review: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    userPic: "assets/images/people.jpg",
+    userPic: "assets/images/people.png",
     color: Color(0xFFFFF3D0),
   ), // Feedback
   Feedback(
     id: 2,
     name: "Ronald Thompson",
     review: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    userPic: "assets/images/people.jpg",
+    userPic: "assets/images/people.png",
     color: Color(0xFFFFFFFF),
   ), // Feedback
   Feedback(
     id: 3,
     name: "Ronald Thompson",
     review: "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
-    userPic: "assets/images/people.jpg",
+    userPic: "assets/images/people.png",
     color: Color(0xFFFFF8E8),
   ), // Feedback
 ];

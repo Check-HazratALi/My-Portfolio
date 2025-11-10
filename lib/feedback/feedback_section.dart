@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/components/section_title.dart';
-import 'package:my_portfolio/constants.dart';
-import 'package:my_portfolio/models/Feedback.dart';
+import 'package:check_hazratali/components/section_title.dart';
+import 'package:check_hazratali/constants.dart';
+import 'package:check_hazratali/models/Feedback.dart';
 
 import 'components/feedback_card.dart';
 

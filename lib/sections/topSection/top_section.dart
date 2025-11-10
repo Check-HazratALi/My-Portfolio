@@ -1,9 +1,9 @@
 import 'dart:ui';
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/constants.dart';
-import 'package:my_portfolio/sections/topSection/components/logo_and_blurbox.dart';
-import 'package:my_portfolio/sections/topSection/components/menu_section.dart';
-import 'package:my_portfolio/sections/topSection/components/person_pic.dart';
+import 'package:check_hazratali/constants.dart';
+import 'package:check_hazratali/sections/topSection/components/logo_and_blurbox.dart';
+import 'package:check_hazratali/sections/topSection/components/menu_section.dart';
+import 'package:check_hazratali/sections/topSection/components/person_pic.dart';
 
 class TopSection extends StatelessWidget {
   const TopSection({super.key});

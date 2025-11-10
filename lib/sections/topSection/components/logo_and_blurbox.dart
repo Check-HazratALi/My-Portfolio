@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/sections/topSection/components/glass_content.dart';
+import 'package:check_hazratali/sections/topSection/components/glass_content.dart';
 
 class LogoAndBlurBox extends StatelessWidget {
   const LogoAndBlurBox({

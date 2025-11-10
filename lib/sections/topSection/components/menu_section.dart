@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/constants.dart';
+import 'package:check_hazratali/constants.dart';
 
 class MenuSection extends StatefulWidget {
   const MenuSection({super.key});

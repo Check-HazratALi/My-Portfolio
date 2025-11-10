@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/models/resent_work.dart';
+import 'package:check_hazratali/models/resent_work.dart';
 
 import '../../../constants.dart';
 

@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/constants.dart';
+import 'package:check_hazratali/constants.dart';
 
 class GlassContent extends StatelessWidget {
   const GlassContent({

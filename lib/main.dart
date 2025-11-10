@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/home_screen.dart';
+import 'package:check_hazratali/home_screen.dart';
 
 void main() {
   runApp(const MyApp());

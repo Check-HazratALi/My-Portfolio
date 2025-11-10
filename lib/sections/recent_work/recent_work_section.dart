@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:my_portfolio/components/hireme_card.dart';
-import 'package:my_portfolio/components/section_title.dart';
-import 'package:my_portfolio/constants.dart';
-import 'package:my_portfolio/models/resent_work.dart';
+import 'package:check_hazratali/components/hireme_card.dart';
+import 'package:check_hazratali/components/section_title.dart';
+import 'package:check_hazratali/constants.dart';
+import 'package:check_hazratali/models/resent_work.dart';
 
 import 'components/recent_work_card.dart';
 
