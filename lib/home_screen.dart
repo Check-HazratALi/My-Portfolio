@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:my_portfolio/constants.dart';
+import 'package:my_portfolio/feedback/feedback_section.dart';
 import 'package:my_portfolio/sections/about/about_section.dart';
 import 'package:my_portfolio/sections/recent_work/recent_work_section.dart';
 import 'package:my_portfolio/sections/service/service_section.dart';
@@ -19,7 +20,9 @@ class HomeScreen extends StatelessWidget {
             AboutSection(),
             ServiceSection(),
             RecentWorkSection(),
-            SizedBox(height: 500,)
+            FeedbackSection(),
+            SizedBox(height: MyDefultPadding),
+            
           ],
         ),
       ),
