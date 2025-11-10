@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:my_portfolio/constants.dart';
 import 'package:my_portfolio/sections/about/about_section.dart';
+import 'package:my_portfolio/sections/service/service_section.dart';
 import 'package:my_portfolio/sections/topSection/top_section.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -15,6 +16,7 @@ class HomeScreen extends StatelessWidget {
             TopSection(),
             SizedBox(height: MyDefultPadding*2),
             AboutSection(),
+            ServiceSection(),
             SizedBox(height: 500,)
           ],
         ),

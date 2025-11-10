@@ -18,7 +18,7 @@ class TopSection extends StatelessWidget {
       decoration: BoxDecoration(
         image: DecorationImage(
           fit: BoxFit.fill,
-          image: AssetImage("assets/images/background1.jpg")
+          image: AssetImage("assets/images/background.png")
         ),
         boxShadow: [MyDefultShadow]
       ),

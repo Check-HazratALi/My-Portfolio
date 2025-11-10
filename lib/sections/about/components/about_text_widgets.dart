@@ -19,8 +19,7 @@ class AboutTextWidgets extends StatelessWidget {
                   ?.copyWith(fontWeight: FontWeight.bold, color: Colors.black)
         ),
         SizedBox(height: MyDefultPadding * 2),
-        Image.asset("assets/images/signature.png"),
-    
+        Image.asset("assets/images/sign.png"),
       ],
     );
   }

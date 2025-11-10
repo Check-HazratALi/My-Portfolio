@@ -41,12 +41,12 @@ class AboutSection extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               MyOutlineButton(
-                imageSrc: 'assets/images/help.png',
+                imageSrc: 'assets/images/hand.png',
                 text: 'Hire Me!',
                 press: () {},
               ),
               SizedBox(width: MyDefultPadding),
-              DefaultButton(imageSrc: 'assets/images/file.png', text: "Download CV", press: () {  },),
+              DefaultButton(imageSrc: 'assets/images/download.png', text: "Download CV", press: () {  },),
             ],
           ),
         ],
