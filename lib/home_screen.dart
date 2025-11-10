@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:my_portfolio/constants.dart';
+import 'package:my_portfolio/sections/about/about_section.dart';
 import 'package:my_portfolio/sections/topSection/top_section.dart';
 
 class HomeScreen extends StatelessWidget {
@@ -11,6 +13,8 @@ class HomeScreen extends StatelessWidget {
         child: Column(
           children: [
             TopSection(),
+            SizedBox(height: MyDefultPadding*2),
+            AboutSection(),
             SizedBox(height: 500,)
           ],
         ),
